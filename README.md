@@ -1,16 +1,20 @@
-## Hi there 👋
+Hi, I'm Sahil
 
-<!--
-**sahilbhatti292005-cloud/sahilbhatti292005-cloud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Computer Engineering student with an interest in web development and software engineering.  
+Currently learning and building projects using HTML, CSS, JavaScript, and basic backend concepts.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Skills
+- HTML, CSS, JavaScript
+- Python / Java (basic)
+- Git and GitHub
+- MySQL (basic)
+
+Projects
+- Portfolio website using HTML and CSS
+- Student management system with basic CRUD functionality
+- Additional practice projects in progress
+
+
+Connect
+- https://www.linkedin.com/in/sahil-bhatti-55b782394/
