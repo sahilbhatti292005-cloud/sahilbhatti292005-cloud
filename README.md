@@ -6,7 +6,7 @@ Currently learning and building projects using HTML, CSS, JavaScript, and basic 
 
 ### Skills
 - HTML, CSS, JavaScript
-- Python and Java (basic)
+- C and C++ (basic)
 - Git and GitHub
 - MySQL (basic)
 
